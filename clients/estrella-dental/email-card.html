@@ -4,10 +4,10 @@
 
   Replace:
     Estrella Dental — email card        page title, e.g. "Fitnessmith — email card"
-    https://swrs-corporate.github.io/swrs-intent-decks/clients/estrella-dental/      absolute https URL the image should link to
-    https://swrs-corporate.github.io/swrs-intent-decks/clients/estrella-dental/cover.jpg    absolute https URL of the 1200x630 cover jpg
+    https://stevendietz.github.io/swrs-intent-decks/clients/estrella-dental/      absolute https URL the image should link to
+    https://stevendietz.github.io/swrs-intent-decks/clients/estrella-dental/cover.jpg    absolute https URL of the 1200x630 cover jpg
     Estrella Dental Collection Activity Report — Southwest Recovery Services — click to view the full report          real alt text — shown when images are blocked
-    Estrella Dental Collection Activity Report (Southwest Recovery Services): https://swrs-corporate.github.io/swrs-intent-decks/clients/estrella-dental/        one-line plain-text fallback, ending in the URL
+    Estrella Dental Collection Activity Report (Southwest Recovery Services): https://stevendietz.github.io/swrs-intent-decks/clients/estrella-dental/        one-line plain-text fallback, ending in the URL
 
   RULES:
     - Host over HTTPS. navigator.clipboard.write() needs a secure context.
@@ -54,12 +54,12 @@
 
   <div class="stage">
     <div id="card">
-      <a href="https://swrs-corporate.github.io/swrs-intent-decks/clients/estrella-dental/" target="_blank" rel="noopener" style="text-decoration:none;border:0;">
-        <img src="https://swrs-corporate.github.io/swrs-intent-decks/clients/estrella-dental/cover.jpg" alt="Estrella Dental Collection Activity Report — Southwest Recovery Services — click to view the full report" width="600"
+      <a href="https://stevendietz.github.io/swrs-intent-decks/clients/estrella-dental/" target="_blank" rel="noopener" style="text-decoration:none;border:0;">
+        <img src="https://stevendietz.github.io/swrs-intent-decks/clients/estrella-dental/cover.jpg" alt="Estrella Dental Collection Activity Report — Southwest Recovery Services — click to view the full report" width="600"
              style="display:block;width:100%;max-width:600px;height:auto;border:0;outline:none;text-decoration:none;border-radius:6px;"/>
       </a>
       <p style="margin:12px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#444;">
-        <a href="https://swrs-corporate.github.io/swrs-intent-decks/clients/estrella-dental/" style="color:#0746ED;font-weight:bold;">View the full report</a>
+        <a href="https://stevendietz.github.io/swrs-intent-decks/clients/estrella-dental/" style="color:#0746ED;font-weight:bold;">View the full report</a>
       </p>
     </div><!-- /card -->
   </div>
@@ -94,7 +94,7 @@
     try {
       await navigator.clipboard.write([new ClipboardItem({
         'text/html':  new Blob([card.innerHTML], {type:'text/html'}),
-        'text/plain': new Blob(['Estrella Dental Collection Activity Report (Southwest Recovery Services): https://swrs-corporate.github.io/swrs-intent-decks/clients/estrella-dental/'],    {type:'text/plain'})
+        'text/plain': new Blob(['Estrella Dental Collection Activity Report (Southwest Recovery Services): https://stevendietz.github.io/swrs-intent-decks/clients/estrella-dental/'],    {type:'text/plain'})
       })]);
       say('Copied — paste with Ctrl+V');
     } catch (e) {
