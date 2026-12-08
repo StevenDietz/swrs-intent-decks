@@ -159,7 +159,7 @@ Target: under 200KB. `@page { size: 1200px 630px; margin: 0; }` in the card CSS.
 ## Step 7 — Push to GitHub Pages (swrs-intent-decks)
 
 PAT: `/mnt/project/GITHUBOPEN.txt` — has full repo write access.
-Base URL: `https://stevendietz.github.io/swrs-intent-decks/`
+Base URL: `https://swrs-corporate.github.io/swrs-intent-decks/`
 
 Push three files via GitHub Contents API (`PUT /repos/StevenDietz/swrs-intent-decks/contents/`):
 
@@ -175,9 +175,9 @@ For each file: GET existing sha first (404 = new file, omit sha from payload). P
 `{"message": "...", "content": "<base64>", "sha": "<existing sha if updating>"}`.
 
 **Live URLs after push:**
-- Report: `https://stevendietz.github.io/swrs-intent-decks/clients/{slug}/`
-- Cover: `https://stevendietz.github.io/swrs-intent-decks/clients/{slug}/cover.jpg`
-- Copy page: `https://stevendietz.github.io/swrs-intent-decks/clients/{slug}/email-card.html`
+- Report: `https://swrs-corporate.github.io/swrs-intent-decks/clients/{slug}/`
+- Cover: `https://swrs-corporate.github.io/swrs-intent-decks/clients/{slug}/cover.jpg`
+- Copy page: `https://swrs-corporate.github.io/swrs-intent-decks/clients/{slug}/email-card.html`
 
 GitHub Pages typically propagates within 1–2 minutes.
 

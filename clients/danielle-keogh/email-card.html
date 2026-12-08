@@ -12,14 +12,14 @@ font-size:16px;font-weight:700;cursor:pointer} #ok{color:#0d7a44;font-weight:700
 <p>Click the button, then paste (Ctrl+V) into Outlook. The image keeps its link.</p>
 <button onclick="copyCard()">Copy linked image</button>
 <div id="ok"></div>
-<div id="src"><a href="https://stevendietz.github.io/swrs-intent-decks/clients/danielle-keogh/"><img src="cover.jpg" alt="Collection Activity Report"></a></div>
+<div id="src"><a href="https://swrs-corporate.github.io/swrs-intent-decks/clients/danielle-keogh/"><img src="cover.jpg" alt="Collection Activity Report"></a></div>
 <script>
 async function copyCard(){
-  const html = '<a href="https://stevendietz.github.io/swrs-intent-decks/clients/danielle-keogh/"><img src="https://stevendietz.github.io/swrs-intent-decks/clients/danielle-keogh/cover.jpg" width="600" style="display:block;border-radius:8px;border:0"></a>';
+  const html = '<a href="https://swrs-corporate.github.io/swrs-intent-decks/clients/danielle-keogh/"><img src="https://swrs-corporate.github.io/swrs-intent-decks/clients/danielle-keogh/cover.jpg" width="600" style="display:block;border-radius:8px;border:0"></a>';
   try{
     await navigator.clipboard.write([new ClipboardItem({
       'text/html': new Blob([html],{type:'text/html'}),
-      'text/plain': new Blob(['https://stevendietz.github.io/swrs-intent-decks/clients/danielle-keogh/'],{type:'text/plain'})
+      'text/plain': new Blob(['https://swrs-corporate.github.io/swrs-intent-decks/clients/danielle-keogh/'],{type:'text/plain'})
     })]);
     document.getElementById('ok').textContent='Copied — paste into Outlook.';
   }catch(e){

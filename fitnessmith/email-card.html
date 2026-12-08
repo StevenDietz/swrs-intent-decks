@@ -43,16 +43,16 @@
   <!-- everything inside #card is what gets copied -->
   <div class="stage">
     <div id="card">
-      <a href="https://stevendietz.github.io/swrs-intent-decks/fitnessmith/" target="_blank" rel="noopener" style="text-decoration:none;border:0;">
-        <img src="https://stevendietz.github.io/swrs-intent-decks/fitnessmith/fitnessmith-cover.jpg"
+      <a href="https://swrs-corporate.github.io/swrs-intent-decks/fitnessmith/" target="_blank" rel="noopener" style="text-decoration:none;border:0;">
+        <img src="https://swrs-corporate.github.io/swrs-intent-decks/fitnessmith/fitnessmith-cover.jpg"
              alt="Southwest Recovery Services — Accounts Receivable Management for Businesses — capabilities overview prepared for Fitnessmith"
              width="600"
              style="display:block;width:100%;max-width:600px;height:auto;border:0;outline:none;text-decoration:none;border-radius:6px;"/>
       </a>
       <p style="margin:12px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#444;">
-        <a href="https://stevendietz.github.io/swrs-intent-decks/fitnessmith/" style="color:#0746ED;font-weight:bold;">View the capabilities overview</a>
+        <a href="https://swrs-corporate.github.io/swrs-intent-decks/fitnessmith/" style="color:#0746ED;font-weight:bold;">View the capabilities overview</a>
         &nbsp;&middot;&nbsp;
-        <a href="https://stevendietz.github.io/swrs-intent-decks/fitnessmith/SWRS-Capabilities-fitnessmith.pdf" style="color:#0746ED;">Download the PDF</a>
+        <a href="https://swrs-corporate.github.io/swrs-intent-decks/fitnessmith/SWRS-Capabilities-fitnessmith.pdf" style="color:#0746ED;">Download the PDF</a>
       </p>
     </div>
   </div>
@@ -79,7 +79,7 @@
 
   document.getElementById('copy').addEventListener('click', async () => {
     const html = card.innerHTML;
-    const text = 'SWRS capabilities overview prepared for Fitnessmith — https://stevendietz.github.io/swrs-intent-decks/fitnessmith/';
+    const text = 'SWRS capabilities overview prepared for Fitnessmith — https://swrs-corporate.github.io/swrs-intent-decks/fitnessmith/';
     try {
       await navigator.clipboard.write([new ClipboardItem({
         'text/html': new Blob([html], {type: 'text/html'}),

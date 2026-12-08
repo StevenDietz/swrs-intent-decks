@@ -243,9 +243,9 @@ Full text of all four in `Vixxo_Email_Drafts.docx`.
 | `Vixxo_Dial_Records.csv` | All 36 dial records with numbers and attempt counts |
 
 ### Live reports (also deployed online)
-- Client-facing collection report — `stevendietz.github.io/swrs-intent-decks/clients/vixxo-kansas/`
-- Internal master dossier — `stevendietz.github.io/swrs-intent-decks/clients/vixxo-kansas-dossier/`
-- Pet Retail Brands deep dossier — `stevendietz.github.io/swrs-intent-decks/clients/pet-retail-brands-dossier/`
+- Client-facing collection report — `swrs-corporate.github.io/swrs-intent-decks/clients/vixxo-kansas/`
+- Internal master dossier — `swrs-corporate.github.io/swrs-intent-decks/clients/vixxo-kansas-dossier/`
+- Pet Retail Brands deep dossier — `swrs-corporate.github.io/swrs-intent-decks/clients/pet-retail-brands-dossier/`
 
 ---
 
